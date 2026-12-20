@@ -8,5 +8,6 @@ TEL;TYPE=CELL:010-6410-3469
 TEL;TYPE=WORK,VOICE:02-527-1820
 TEL;TYPE=WORK,FAX:02-527-1821
 EMAIL;TYPE=WORK:kctlabs@hanmail.net
-ADR;TYPE=WORK:;;법원로 128 문정 SK V1 GL 메트로시티 C동 604호;송파구;서울특별시;05854;대한민국
+URL:https://www.kctlabs.com
+ADR;TYPE=WORK:;;법원로 128 문정역 SKV1 C동 603~604;송파구;서울특별시;05854;대한민국
 END:VCARD
