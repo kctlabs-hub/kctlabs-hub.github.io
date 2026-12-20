@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N:진;미선;;;
+FN:진미선
+ORG:(주)한국건설시험원
+TITLE:대표이사
+TEL;TYPE=CELL:010-6307-9572
+TEL;TYPE=WORK,VOICE:02-527-1820
+TEL;TYPE=WORK,FAX:02-527-1821
+EMAIL;TYPE=WORK:kctlabs@hanmail.net
+URL:https://www.kctlabs.com
+ADR;TYPE=WORK:;;법원로 128 문정역 SKV1 C동 603~604호;송파구;서울특별시;05854;대한민국
+END:VCARD
